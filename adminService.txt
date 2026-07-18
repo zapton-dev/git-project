@@ -1,0 +1,1 @@
+admin is capable of adding and removing users
